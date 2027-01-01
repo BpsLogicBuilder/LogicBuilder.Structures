@@ -83,7 +83,7 @@ namespace LogicBuilder.Structures.Tests.ExpressionDescriptors
         }
 
         [Fact]
-        public void ConcerterWorkes_WithCustomMethodDescripto_InExternalAssembly()
+        public void ConverterWorks_WithCustomMethodDescriptor_InExternalAssembly()
         {
             // Arrange - Using string.Substring as an instance method
             var parameterName = "$it";
