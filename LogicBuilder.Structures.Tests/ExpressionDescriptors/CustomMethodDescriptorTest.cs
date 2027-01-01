@@ -101,9 +101,7 @@ namespace LogicBuilder.Structures.Tests.ExpressionDescriptors
 
             // Act
             string json = JsonSerializer.Serialize(descriptor);
-            JsonSerializerOptions options = new();
-            options.Converters.Add(new DescriptorConverter(typeof(CustomMethodDescriptor).Assembly));
-            var deserializedDescriptor = (CustomMethodDescriptor)JsonSerializer.Deserialize<DescriptorBase>(json, options)!;
+            var deserializedDescriptor = (CustomMethodDescriptor)JsonSerializer.Deserialize<DescriptorBase>(json, SerializationOptions.TestAssembly)!;
 
             // Assert
             Assert.NotNull(deserializedDescriptor);

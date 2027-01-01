@@ -1,3 +1,4 @@
+* 2027-01-01 - AB#302: Make test assembly serialization options reusable.
 * 2027-01-01 - AB#302: Typos.
 * 2027-01-01 - AB#302: Remove CustomMethodDescriptor for safety.
 * 2026-10-05 - AB#239: Fixing SonarQube recommendation.
